@@ -1,0 +1,21 @@
+# Godot 4 editor and import cache
+.godot/
+.import/
+
+# Export configuration generated per-machine
+export.cfg
+export_presets.cfg
+
+# Crash dumps
+mono_crash.*.json
+
+# Common editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep repository entrypoints and docs visible
+!README.md
+!docs/
+!docs/**
